@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ═══ PRIMARY SEO ═══ -->
+  <title>VA Graphics | Logo Designer & Web Designer in Kurukshetra, Haryana</title>
+  <meta name="description" content="VA Graphics – Kurukshetra's trusted logo designer, web designer & social media graphic studio. Professional branding, websites & marketing visuals for local businesses in Haryana. Call +91 98969 18475." />
+  <meta name="keywords" content="graphic designer Kurukshetra, logo design Kurukshetra, web designer Kurukshetra, social media graphics Haryana, branding Kurukshetra, website design Kurukshetra, ग्राफिक डिजाइनर कुरुक्षेत्र, logo designer Haryana, VA Graphics, Vipul Anand" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.vipulanand.in/" />
+
+  <!-- ═══ OPEN GRAPH (WhatsApp / Facebook previews) ═══ -->
+  <meta property="og:title" content="VA Graphics | Logo & Web Design in Kurukshetra" />
+  <meta property="og:description" content="Bold logos, clean websites & scroll-stopping social graphics for Kurukshetra businesses. Call or WhatsApp: +91 98969 18475" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.vipulanand.in/" />
+  <meta property="og:image" content="images/logo.png" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- ═══ TWITTER CARD ═══ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VA Graphics | Kurukshetra" />
+  <meta name="twitter:description" content="Logo design, web development & social media graphics for businesses in Kurukshetra, Haryana." />
+
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- ═══ LOCAL BUSINESS SCHEMA (Google Business) ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "VA Graphics",
+    "description": "Professional logo design, web design, and social media graphic services for businesses in Kurukshetra and Haryana.",
+    "image": "https://www.vipulanand.in/images/logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kurukshetra",
+      "addressRegion": "Haryana",
+      "postalCode": "136118",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "29.9695",
+      "longitude": "76.8783"
+    },
+    "areaServed": ["Kurukshetra", "Haryana", "India"],
+    "telephone": "+919896918475",
+    "email": "va@vipulanand.in",
+    "url": "https://www.vipulanand.in/",
+    "priceRange": "₹₹",
+    "openingHours": "Mo-Sa 09:00-19:00",
+    "sameAs": [
+      "https://wa.me/919896918475"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Design Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Logo Design"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web Design & Development"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social Media Graphics"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brand Identity"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marketing Visuals"}}
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    /* ═══ DESIGN TOKENS — inspired by VA logo: black, red, blue, white ═══ */
+    :root {
+      --bg: #0a0a0a;
+      --bg2: #111111;
+      --bg3: #1a1a1a;
+      --card: #161616;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --red: #e11d48;
+      --red2: #fb7185;
+      --blue: #3b82f6;
+      --blue2: #60a5fa;
+      --white: #ffffff;
+      --line: rgba(255,255,255,0.08);
+      --shadow: 0 8px 32px rgba(0,0,0,0.5);
+      --radius: 16px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1160px, 92vw); margin: auto; }
+
+    /* ═══ HEADER ═══ */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center;
+      justify-content: space-between;
+      padding: 14px 0; gap: 16px;
+    }
+    .logo-wrap { display: flex; align-items: center; gap: 12px; }
+    .logo-img {
+      width: 40px; height: 40px;
+      border-radius: 8px; object-fit: contain;
+      background: #000; border: 1px solid rgba(225,29,72,0.4);
+    }
+    .logo-text { font-size: 1.2rem; font-weight: 800; letter-spacing: 1px; }
+    .logo-text .v { color: var(--red); }
+    .logo-text .a { color: var(--blue2); }
+    .menu { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; color: var(--muted); }
+    .menu a:hover { color: var(--white); }
+    .nav-cta {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 16px; border-radius: 8px;
+      background: var(--red); color: #fff;
+      font-size: 13px; font-weight: 700; transition: background .2s;
+    }
+    .nav-cta:hover { background: #be123c; }
+
+    /* ═══ HERO ═══ */
+    .hero { padding: 72px 0 56px; position: relative; overflow: hidden; }
+    .hero::before {
+      content: ''; position: absolute; top: -120px; right: -80px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(225,29,72,0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: ''; position: absolute; bottom: -80px; left: -80px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px; align-items: center; position: relative; z-index: 1;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(225,29,72,0.12); border: 1px solid rgba(225,29,72,0.3);
+      color: var(--red2); padding: 6px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; margin-bottom: 20px;
+    }
+    .badge::before { content: '●'; font-size: 8px; }
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      line-height: 1.08; font-weight: 900; margin-bottom: 18px; letter-spacing: -1px;
+    }
+    h1 .accent-red { color: var(--red); }
+    h1 .accent-blue { color: var(--blue2); }
+    .lead { font-size: 1.05rem; color: var(--muted); max-width: 58ch; margin-bottom: 28px; }
+
+    /* ═══ BUTTONS ═══ */
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 8px; padding: 13px 22px; border-radius: 12px;
+      font-weight: 700; font-size: 15px; border: 1px solid transparent;
+      transition: all .2s ease; cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-red { background: var(--red); color: #fff; box-shadow: 0 4px 24px rgba(225,29,72,0.4); }
+    .btn-red:hover { background: #be123c; }
+    .btn-green { background: #16a34a; color: #fff; box-shadow: 0 4px 24px rgba(22,163,74,0.3); }
+    .btn-green:hover { background: #15803d; }
+    .btn-outline { background: transparent; color: var(--text); border-color: var(--line); }
+    .btn-outline:hover { border-color: rgba(255,255,255,0.25); background: var(--bg3); }
+
+    /* ═══ HERO PANEL ═══ */
+    .hero-panel {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 20px; padding: 28px; box-shadow: var(--shadow);
+    }
+    .hero-panel h2 { font-size: 1.1rem; margin-bottom: 6px; }
+    .hero-panel .sub { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+    .service-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .service-list li {
+      display: flex; align-items: center; gap: 10px; font-size: 14px;
+      padding: 10px 12px; border-radius: 10px; background: var(--bg3); border: 1px solid var(--line);
+    }
+    .service-list li .icon { font-size: 18px; }
+    .stats-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 18px; }
+    .stat-box {
+      text-align: center; padding: 14px 8px;
+      background: var(--bg3); border-radius: 12px; border: 1px solid var(--line);
+    }
+    .stat-box strong { display: block; font-size: 1.3rem; color: var(--white); }
+    .stat-box span { font-size: 11px; color: var(--muted); }
+
+    /* ═══ SECTIONS ═══ */
+    section { padding: 64px 0; }
+    .section-label {
+      display: inline-block; font-size: 12px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase; color: var(--red); margin-bottom: 10px;
+    }
+    .section-title { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; margin-bottom: 12px; letter-spacing: -0.5px; }
+    .section-text { color: var(--muted); max-width: 65ch; margin-bottom: 36px; }
+
+    /* ═══ SERVICES GRID ═══ */
+    .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .svc-card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 24px;
+      transition: border-color .2s, transform .2s; position: relative; overflow: hidden;
+    }
+    .svc-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0;
+      height: 3px; background: linear-gradient(90deg, var(--red), var(--blue));
+      opacity: 0; transition: opacity .2s;
+    }
+    .svc-card:hover { border-color: rgba(225,29,72,0.4); transform: translateY(-4px); }
+    .svc-card:hover::before { opacity: 1; }
+    .svc-icon { font-size: 2rem; margin-bottom: 14px; }
+    .svc-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .svc-card p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .svc-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+    .tag {
+      font-size: 11px; padding: 4px 8px; border-radius: 999px;
+      background: var(--bg3); border: 1px solid var(--line); color: var(--muted);
+    }
+
+    /* ═══ WHY US ═══ */
+    .why-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; }
+    .why-card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 22px;
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    .why-icon {
+      width: 42px; height: 42px; border-radius: 10px;
+      background: rgba(225,29,72,0.1); border: 1px solid rgba(225,29,72,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .why-card h3 { font-size: 1rem; margin-bottom: 4px; }
+    .why-card p { color: var(--muted); font-size: 13.5px; }
+
+    /* ═══ GALLERY ═══ */
+    .gallery-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+    .gallery-item {
+      border-radius: 16px; overflow: hidden; aspect-ratio: 1/1;
+      background: var(--bg3); border: 1px solid var(--line);
+      position: relative; transition: transform .2s, box-shadow .2s; cursor: pointer;
+    }
+    .gallery-item:hover { transform: scale(1.03); box-shadow: 0 12px 40px rgba(0,0,0,0.6); }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .gallery-item:hover img { transform: scale(1.08); }
+    .gallery-caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 30px 12px 12px;
+      background: linear-gradient(transparent, rgba(0,0,0,0.85));
+      font-size: 13px; font-weight: 700; color: #fff;
+    }
+    .gallery-ph {
+      width: 100%; height: 100%; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 6px;
+      color: var(--muted); font-size: 12px; text-align: center; padding: 10px;
+    }
+    .gallery-ph .ph-icon { font-size: 2.2rem; }
+
+    /* ═══ TESTIMONIALS ═══ */
+    .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .testi-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .testi-stars { color: #fbbf24; font-size: 14px; margin-bottom: 10px; }
+    .testi-text { color: var(--muted); font-size: 14px; line-height: 1.7; margin-bottom: 14px; font-style: italic; }
+    .testi-author { display: flex; align-items: center; gap: 10px; }
+    .testi-avatar {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--red), var(--blue));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 14px; color: #fff; flex-shrink: 0;
+    }
+    .testi-name { font-size: 14px; font-weight: 700; }
+    .testi-biz { font-size: 12px; color: var(--muted); }
+
+    /* ═══ CONTACT ═══ */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .contact-card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+    .contact-row {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 14px 0; border-bottom: 1px solid var(--line);
+    }
+    .contact-row:last-of-type { border-bottom: none; }
+    .contact-icon {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: var(--bg3); border: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .contact-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .contact-value { font-weight: 600; font-size: 15px; }
+    .contact-value a { color: var(--text); }
+    .contact-value a:hover { color: var(--red2); }
+    .mapbox { border-radius: 20px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); min-height: 320px; }
+    .mapbox iframe { width: 100%; height: 100%; border: 0; min-height: 320px; }
+
+    /* ═══ GOOGLE BUSINESS BANNER ═══ */
+    .gbp-banner {
+      background: linear-gradient(135deg, rgba(225,29,72,0.08), rgba(59,130,246,0.08));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px; padding: 32px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+    }
+    .gbp-banner h3 { font-size: 1.2rem; margin-bottom: 6px; }
+    .gbp-banner p { color: var(--muted); font-size: 14px; max-width: 50ch; }
+
+    /* ═══ FOOTER ═══ */
+    footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .footer-logo { font-weight: 800; font-size: 1rem; }
+    .footer-logo .v { color: var(--red); }
+    .footer-logo .a { color: var(--blue2); }
+
+    /* ═══ STICKY MOBILE BAR ═══ */
+    .sticky-mobile {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0;
+      padding: 10px 12px 16px;
+      background: rgba(10,10,10,0.97); border-top: 1px solid var(--line);
+      gap: 8px; z-index: 200;
+    }
+    .sticky-mobile a { flex: 1; text-align: center; font-weight: 700; font-size: 14px; }
+
+    /* ═══ DIVIDER ═══ */
+    .divider { height: 1px; background: var(--line); }
+
+    /* ═══ RESPONSIVE ═══ */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2,1fr); }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); }
+      .testi-grid { grid-template-columns: repeat(2,1fr); }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .menu, .nav-cta { display: none; }
+      section { padding: 44px 0; }
+      .hero { padding: 40px 0 36px; }
+      h1 { font-size: 2.1rem; }
+      .services-grid, .why-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); }
+      .testi-grid { grid-template-columns: 1fr; }
+      .stats-row { grid-template-columns: 1fr 1fr; }
+      .sticky-mobile { display: flex; }
+      .gbp-banner { flex-direction: column; }
+      body { padding-bottom: 80px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header>
+    <div class="container nav">
+      <div class="logo-wrap">
+        <!-- Place your VA logo file at: images/logo.png -->
+        <img class="logo-img" src="images/logo.png" alt="VA Graphics Logo" onerror="this.style.display='none'" />
+        <div class="logo-text"><span class="v">VA</span> <span class="a">Graphics</span></div>
+      </div>
+      <nav class="menu" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="tel:+919896918475">📞 Call Now</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" aria-label="Hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Kurukshetra's Creative Design Studio</div>
+          <h1>
+            Bold <span class="accent-red">Design.</span><br>
+            Real <span class="accent-blue">Results.</span>
+          </h1>
+          <p class="lead">
+            VA Graphics crafts logos, websites &amp; social media visuals that make Kurukshetra businesses impossible to ignore. Local roots. Professional finish.
+          </p>
+          <div class="actions">
+            <a class="btn btn-red" href="tel:+919896918475">📞 +91 98969 18475</a>
+            <a class="btn btn-green" href="https://wa.me/919896918475?text=Hi%20VA%20Graphics%2C%20I%20need%20design%20help" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a class="btn btn-outline" href="mailto:va@vipulanand.in">✉ va@vipulanand.in</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <h2>What we deliver</h2>
+          <p class="sub">Everything your business needs to look trustworthy online.</p>
+          <ul class="service-list">
+            <li><span class="icon">🎨</span> Logo &amp; Brand Identity Design</li>
+            <li><span class="icon">🌐</span> Responsive Business Websites</li>
+            <li><span class="icon">📱</span> Social Media Creatives &amp; Posts</li>
+            <li><span class="icon">📄</span> Brochures, Posters &amp; Print Design</li>
+            <li><span class="icon">📈</span> Business Growth Consulting</li>
+          </ul>
+          <div class="stats-row">
+            <div class="stat-box"><strong>100%</strong><span>Client Approved</span></div>
+            <div class="stat-box"><strong>Fast</strong><span>Turnaround</span></div>
+            <div class="stat-box"><strong>Local</strong><span>Kurukshetra</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="about">
+      <div class="container">
+        <div class="section-label">About</div>
+        <h2 class="section-title">Kurukshetra's home-grown design studio</h2>
+        <p class="section-text">
+          VA Graphics is a Kurukshetra-based creative studio run by Vipul Anand — a designer who understands the local market, the local audience, and what it takes for a Haryana business to stand out. From bold logos to clean, fast-loading websites, every project is built with one goal: making your business the obvious choice for your customers.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <div style="padding:12px 18px; background:var(--card); border:1px solid var(--line); border-radius:10px; font-size:14px;">🏙️ Based in Kurukshetra, Haryana</div>
+          <div style="padding:12px 18px; background:var(--card); border:1px solid var(--line); border-radius:10px; font-size:14px;">🤝 Client-first approach</div>
+          <div style="padding:12px 18px; background:var(--card); border:1px solid var(--line); border-radius:10px; font-size:14px;">⚡ Modern design tools</div>
+          <div style="padding:12px 18px; background:var(--card); border:1px solid var(--line); border-radius:10px; font-size:14px;">📦 End-to-end branding</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section id="services">
+      <div class="container">
+        <div class="section-label">Services</div>
+        <h2 class="section-title">What VA Graphics does for you</h2>
+        <p class="section-text">Design services built for small businesses, shops, startups and growing brands in Kurukshetra and across Haryana.</p>
+        <div class="services-grid">
+          <article class="svc-card">
+            <div class="svc-icon">🎨</div>
+            <h3>Logo &amp; Brand Identity</h3>
+            <p>A unique, professional logo that represents your business and builds instant recognition with your customers.</p>
+            <div class="svc-tags">
+              <span class="tag">Logo Design</span><span class="tag">Brand Kit</span>
+              <span class="tag">Letterhead</span><span class="tag">Business Cards</span>
+            </div>
+          </article>
+          <article class="svc-card">
+            <div class="svc-icon">🌐</div>
+            <h3>Web Design &amp; Development</h3>
+            <p>Fast, mobile-friendly websites that look professional on every device and convert visitors into customers.</p>
+            <div class="svc-tags">
+              <span class="tag">HTML / CSS</span><span class="tag">Mobile First</span>
+              <span class="tag">SEO Ready</span><span class="tag">Fast Loading</span>
+            </div>
+          </article>
+          <article class="svc-card">
+            <div class="svc-icon">📱</div>
+            <h3>Social Media Graphics</h3>
+            <p>Eye-catching posts, banners and story graphics for Instagram, Facebook and WhatsApp that stop the scroll.</p>
+            <div class="svc-tags">
+              <span class="tag">Instagram Posts</span><span class="tag">Reels Covers</span>
+              <span class="tag">Facebook Banners</span><span class="tag">WhatsApp Flyers</span>
+            </div>
+          </article>
+          <article class="svc-card">
+            <div class="svc-icon">🖨️</div>
+            <h3>Print &amp; Marketing Visuals</h3>
+            <p>Brochures, posters, banners and packaging designed to look impressive in print and at local events.</p>
+            <div class="svc-tags">
+              <span class="tag">Brochures</span><span class="tag">Posters</span>
+              <span class="tag">Flex Banners</span><span class="tag">Visiting Cards</span>
+            </div>
+          </article>
+          <article class="svc-card">
+            <div class="svc-icon">🖼️</div>
+            <h3>Illustration &amp; Digital Art</h3>
+            <p>Custom illustrations and digital artwork for brands that want something truly unique and visually memorable.</p>
+            <div class="svc-tags">
+              <span class="tag">Poster Art</span><span class="tag">Character Design</span><span class="tag">Event Creatives</span>
+            </div>
+          </article>
+          <article class="svc-card">
+            <div class="svc-icon">📈</div>
+            <h3>Business Growth Consulting</h3>
+            <p>Practical guidance on how to present your business online, improve your Google presence and attract more customers.</p>
+            <div class="svc-tags">
+              <span class="tag">Google Business</span><span class="tag">Online Presence</span><span class="tag">Local SEO</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ PORTFOLIO ═══ -->
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-label">Portfolio</div>
+        <h2 class="section-title">Client-approved work</h2>
+        <p class="section-text">Real projects, real clients. Every piece is a design that a client approved and uses in their business today.</p>
+
+        <!--
+          HOW TO ADD YOUR IMAGES:
+          1. Create a folder called "images" next to this index.html file
+          2. Save your VA logo as:        images/logo.png
+          3. Save work samples as:        images/work1.png  (YEAR LOG logo)
+                                          images/work2.png  (Maple leaf circular logo)
+                                          images/work3.png  (Anand Agro Farms)
+                                          images/work4.png  (Meditation poster art)
+          Images will show automatically once placed in the images/ folder.
+        -->
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="images/work1.png" alt="YEAR LOG typographic logo designed by VA Graphics Kurukshetra" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=&quot;gallery-ph&quot;><div class=&quot;ph-icon&quot;>🔡</div><strong>YEAR LOG</strong><span>Typography Logo</span></div>'" />
+            <div class="gallery-caption">YEAR LOG — Type Logo</div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/work2.png" alt="Circular brand icon logo designed by VA Graphics Kurukshetra" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=&quot;gallery-ph&quot;><div class=&quot;ph-icon&quot;>🍁</div><strong>Brand Icon</strong><span>Circular Logo</span></div>'" />
+            <div class="gallery-caption">Circular Brand Icon</div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/work3.png" alt="Anand Agro Farms brand identity by VA Graphics" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=&quot;gallery-ph&quot;><div class=&quot;ph-icon&quot;>🌾</div><strong>Anand Agro Farms</strong><span>Brand Identity</span></div>'" />
+            <div class="gallery-caption">Anand Agro Farms</div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/work4.png" alt="Meditation poster digital illustration by VA Graphics" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=&quot;gallery-ph&quot;><div class=&quot;ph-icon&quot;>🧘</div><strong>Meditation Poster</strong><span>Digital Illustration</span></div>'" />
+            <div class="gallery-caption">Digital Illustration</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ WHY CHOOSE US ═══ -->
+    <section id="why">
+      <div class="container">
+        <div class="section-label">Why VA Graphics</div>
+        <h2 class="section-title">The local edge that matters</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">📍</div>
+            <div>
+              <h3>Truly Local</h3>
+              <p>We are in Kurukshetra. We know the market, the language, and what local customers respond to. No generic outsourced work.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">✅</div>
+            <div>
+              <h3>100% Client-Approved</h3>
+              <p>Every logo and visual in our portfolio was reviewed, revised and approved by real clients — not portfolio fillers.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">💬</div>
+            <div>
+              <h3>Plain Language</h3>
+              <p>No jargon. We explain what we're doing in simple terms so you're always in control of the project.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">⚡</div>
+            <div>
+              <h3>Fast Turnaround</h3>
+              <p>We respect your timelines. Most logo projects are delivered within 3–5 working days. Website timelines agreed upfront.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <!-- EDIT: Replace the placeholder quotes below with real client quotes. Even 2–3 real testimonials will dramatically improve trust. -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-label">Testimonials</div>
+        <h2 class="section-title">What clients say</h2>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Vipul designed our Anand Agro Farms logo and it came out exactly as we imagined — clean, professional and unique. Highly recommend VA Graphics."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div>
+                <div class="testi-name">Anand Ji</div>
+                <div class="testi-biz">Anand Agro Farms, Kurukshetra</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Got our social media creatives and visiting card design done. Delivered fast and quality was excellent. Our customers noticed the difference immediately."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">R</div>
+              <div>
+                <div class="testi-name">— Replace with real name</div>
+                <div class="testi-biz">Business name, Kurukshetra</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Very professional and easy to work with. Understood our requirements from the first call and delivered a complete brand kit that we use every day."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">S</div>
+              <div>
+                <div class="testi-name">— Replace with real name</div>
+                <div class="testi-biz">Business name, Haryana</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Let's build something great</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <div class="contact-icon">📞</div>
+              <div>
+                <div class="contact-label">Phone / WhatsApp</div>
+                <div class="contact-value"><a href="tel:+919896918475">+91 98969 18475</a></div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value"><a href="mailto:va@vipulanand.in">va@vipulanand.in</a></div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">📍</div>
+              <div>
+                <div class="contact-label">Location</div>
+                <!-- EDIT: Add your exact street address here for better local SEO -->
+                <div class="contact-value">Kurukshetra, Haryana — 136118</div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <div class="contact-label">Working Hours</div>
+                <div class="contact-value">Mon – Sat, 9 AM – 7 PM</div>
+              </div>
+            </div>
+            <div class="actions" style="margin-top:20px;">
+              <a class="btn btn-red" href="tel:+919896918475">📞 Call</a>
+              <a class="btn btn-green" href="https://wa.me/919896918475?text=Hi%20VA%20Graphics%2C%20I%20need%20design%20help" target="_blank" rel="noopener">💬 WhatsApp</a>
+              <a class="btn btn-outline" href="https://www.google.com/maps?q=Kurukshetra+Haryana" target="_blank" rel="noopener">🗺 Maps</a>
+            </div>
+          </div>
+          <div class="mapbox">
+            <iframe
+              title="VA Graphics — Kurukshetra, Haryana"
+              src="https://www.google.com/maps?q=Kurukshetra,Haryana,India&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ GOOGLE BUSINESS BANNER ═══ -->
+    <section style="padding:40px 0 56px;">
+      <div class="container">
+        <div class="gbp-banner">
+          <div>
+            <h3>⭐ Find us on Google</h3>
+            <p>Search <strong>"VA Graphics Kurukshetra"</strong> on Google Maps, leave a review, and help us rank higher for local clients. Your review makes a real difference!</p>
+          </div>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/VA+Graphics+Kurukshetra" target="_blank" rel="noopener">View on Google Maps →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <div class="footer-logo"><span class="v">VA</span> <span class="a">Graphics</span></div>
+        <div style="margin-top:4px;">Graphic Design Studio · Kurukshetra, Haryana</div>
+      </div>
+      <div>© <span id="yr"></span> VA Graphics · All rights reserved</div>
+      <div><a href="mailto:va@vipulanand.in" style="color:var(--muted);">va@vipulanand.in</a></div>
+    </div>
+  </footer>
+
+  <!-- ═══ STICKY MOBILE CTA ═══ -->
+  <div class="sticky-mobile" role="navigation" aria-label="Quick contact">
+    <a class="btn btn-red" href="tel:+919896918475" style="font-size:13px;">📞 Call</a>
+    <a class="btn btn-green" href="https://wa.me/919896918475?text=Hi%20VA%20Graphics%2C%20I%20need%20design%20help" target="_blank" rel="noopener" style="font-size:13px;">💬 WhatsApp</a>
+    <a class="btn btn-outline" href="https://www.google.com/maps?q=Kurukshetra" target="_blank" rel="noopener" style="font-size:13px;">🗺 Maps</a>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
