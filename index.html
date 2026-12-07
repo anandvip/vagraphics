@@ -335,6 +335,18 @@
     }
     .sticky-mobile a { flex: 1; text-align: center; font-weight: 700; font-size: 14px; }
 
+    /* ═══ DAILY DISPATCH ═══ */
+    .dispatch-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-bottom: 20px; }
+    .dispatch-card {
+      display: block; background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 22px; transition: border-color .2s, transform .2s;
+    }
+    .dispatch-card:hover { border-color: var(--red); transform: translateY(-2px); }
+    .dispatch-card .d-date { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--blue2); }
+    .dispatch-card strong { display: block; margin-top: 6px; font-size: 1.05rem; }
+    .dispatch-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 960px) { .dispatch-grid { grid-template-columns: 1fr; } }
+
     /* ═══ DIVIDER ═══ */
     .divider { height: 1px; background: var(--line); }
 
@@ -417,6 +429,27 @@
             <div class="stat-box"><strong>Fast</strong><span>Turnaround</span></div>
             <div class="stat-box"><strong>Clear</strong><span>Pricing</span></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ═══ DAILY DISPATCH ═══ -->
+    <section id="dispatch">
+      <div class="container">
+        <div class="section-label">Daily Dispatch</div>
+        <h2 class="section-title">Morning briefs on AI, science, India macro and agriculture</h2>
+        <p class="section-text">A fresh edition every day, with a weekly round-up. Open the latest or browse the archive by month.</p>
+        <div class="dispatch-grid">
+          <a class="dispatch-card" href="/dispatch/2026-12/2026-12-07.html"><span class="d-date">2026-12-07 · Latest</span><strong>Monday, 7 December</strong></a>
+          <a class="dispatch-card" href="/dispatch/2026-12/2026-12-06.html"><span class="d-date">2026-12-06</span><strong>Sunday, 6 December</strong></a>
+          <a class="dispatch-card" href="/dispatch/2026-12/2026-12-05.html"><span class="d-date">2026-12-05</span><strong>Saturday, 5 December</strong></a>
+        </div>
+        <div class="dispatch-links">
+          <a class="btn btn-red" href="/dispatch/2026-12/">December 2026</a>
+          <a class="btn btn-outline" href="/dispatch/2026-11/">November 2026</a>
+          <a class="btn btn-outline" href="/dispatch/">Full archive</a>
         </div>
       </div>
     </section>
