@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VA Graphics Daily Dispatch — December 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --line: #e7e5e4;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--ink);
+      color: #fafaf9;
+      padding: 18px 0;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .logo { font-family: "Instrument Serif", serif; font-size: 1.4rem; letter-spacing: -0.02em; }
+    .logo span { color: #fbbf24; }
+    nav a { color: #d6d3d1; text-decoration: none; margin-left: 18px; font-size: 0.92rem; }
+    nav a:hover { color: #fff; }
+    .hero {
+      padding: 48px 0 32px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      font-family: "Instrument Serif", serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 0 0 12px;
+    }
+    .deck {
+      font-family: "Newsreader", serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin: 0 0 28px;
+    }
+    .carousel {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(260px, 1fr);
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+    }
+    .carousel-card {
+      scroll-snap-align: start;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      min-height: 160px;
+    }
+    .carousel-card .label {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .carousel-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .carousel-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .months { padding: 36px 0 60px; }
+    .month {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--card);
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    .month-toggle {
+      width: 100%;
+      background: none;
+      border: 0;
+      padding: 18px 22px;
+      text-align: left;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .month-toggle:hover { background: #fafaf9; }
+    .month-body { display: none; padding: 0 22px 22px; }
+    .month.open .month-body { display: block; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .day-card {
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      background: #fafaf9;
+    }
+    .day-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .day-card .date {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .day-card strong { display: block; margin-top: 4px; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 40px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    @media (max-width: 640px) {
+      nav a { margin-left: 12px; }
+      .carousel { grid-auto-columns: 85%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">VA <span>Graphics</span> Dispatch</div>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/dispatch/">Archive</a>
+        <a href="../2026-12/">December 2026</a><a href="../2026-11/">November 2026</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>December 2026</h1>
+      <p class="deck">Every dispatch from December 2026, latest first.</p>
+    </div>
+  </section>
+
+  <section class="months">
+    <div class="wrap">
+      <div class="month open">
+        <div class="month-body" style="display:block;padding-top:22px">
+          <div class="grid">
+            <a class="day-card" href="2026-12-07.html">
+              <span class="date">2026-12-07</span>
+              <strong>Monday, 7 December</strong>
+            </a>
+            <a class="day-card" href="2026-12-06.html">
+              <span class="date">2026-12-06</span>
+              <strong>Sunday, 6 December</strong>
+            </a>
+            <a class="day-card" href="weekly-roundup-2026-12-06.html">
+              <span class="date">Weekly</span>
+              <strong>Weekly Roundup · Nov 30 – Dec 6, 2026</strong>
+            </a>
+            <a class="day-card" href="2026-12-05.html">
+              <span class="date">2026-12-05</span>
+              <strong>Saturday, 5 December</strong>
+            </a>
+            <a class="day-card" href="2026-12-04.html">
+              <span class="date">2026-12-04</span>
+              <strong>Friday, 4 December</strong>
+            </a>
+            <a class="day-card" href="2026-12-03.html">
+              <span class="date">2026-12-03</span>
+              <strong>Thursday, 3 December</strong>
+            </a>
+            <a class="day-card" href="2026-12-02.html">
+              <span class="date">2026-12-02</span>
+              <strong>Wednesday, 2 December</strong>
+            </a>
+            <a class="day-card" href="2026-12-01.html">
+              <span class="date">2026-12-01</span>
+              <strong>Tuesday, 1 December</strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      VA Graphics · Daily Dispatch · <a href="/dispatch/">Full archive</a> · <a href="/">Back to main site</a>
+    </div>
+  </footer>
+</body>
+</html>
