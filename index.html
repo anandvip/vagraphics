@@ -371,6 +371,94 @@
       .gbp-banner { flex-direction: column; }
       body { padding-bottom: 80px; }
     }
+
+    /* ═══ EDITORIAL ART CAROUSEL ═══ */
+    .art-showcase {
+      margin-top: 36px; background: var(--card); border: 1px solid var(--line);
+      border-radius: 20px; padding: 24px; box-shadow: var(--shadow);
+    }
+    .art-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+    .art-head h3 { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.3px; }
+    .art-head p { color: var(--muted); font-size: 14px; max-width: 62ch; margin-top: 4px; }
+    .art-all { color: var(--blue2); font-weight: 700; font-size: 14px; white-space: nowrap; }
+    .art-all:hover { color: var(--white); }
+    .art-stage {
+      position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden;
+      background: var(--bg3); border: 1px solid var(--line); touch-action: pan-y;
+    }
+    .art-stage img {
+      width: 100%; height: 100%; object-fit: cover; cursor: zoom-in;
+      opacity: 0; transition: opacity .35s ease;
+    }
+    .art-stage img.loaded { opacity: 1; }
+    .art-nav {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+      background: rgba(10,10,10,0.62); border: 1px solid rgba(255,255,255,0.2); color: #fff;
+      font-size: 24px; line-height: 1; display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .art-nav:hover { background: rgba(225,29,72,0.85); }
+    .art-prev { left: 12px; }
+    .art-next { right: 12px; }
+    .art-count {
+      position: absolute; top: 12px; right: 12px;
+      background: rgba(10,10,10,0.72); border: 1px solid rgba(255,255,255,0.14);
+      color: #fff; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+    }
+    .art-bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-top: 16px; }
+    .art-meta { flex: 1 1 320px; min-width: 0; }
+    .art-date { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--blue2); }
+    .art-cap { font-size: 15px; color: var(--text); margin-top: 2px; }
+    .art-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .art-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 9px 14px; border-radius: 10px; cursor: pointer;
+      font-size: 13px; font-weight: 700; border: 1px solid var(--line);
+      background: transparent; color: var(--text); transition: all .2s; font-family: inherit;
+    }
+    .art-btn:hover { border-color: rgba(255,255,255,0.25); background: var(--bg3); }
+    .art-btn-red { background: var(--red); border-color: var(--red); color: #fff; }
+    .art-btn-red:hover { background: #be123c; border-color: #be123c; }
+    .art-thumbs {
+      display: flex; gap: 10px; overflow-x: auto; padding: 16px 2px 6px;
+      scroll-snap-type: x proximity; scrollbar-width: thin;
+    }
+    .art-thumb {
+      flex: 0 0 128px; scroll-snap-align: start; padding: 0; cursor: pointer;
+      background: var(--bg3); border: 2px solid transparent; border-radius: 10px; overflow: hidden;
+      position: relative; opacity: .7; transition: opacity .2s, border-color .2s;
+    }
+    .art-thumb:hover { opacity: 1; }
+    .art-thumb[aria-current="true"] { border-color: var(--red); opacity: 1; }
+    .art-thumb img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .art-thumb span {
+      position: absolute; left: 6px; bottom: 5px;
+      background: rgba(10,10,10,0.78); color: #fff; font-size: 11px; font-weight: 700;
+      padding: 1px 7px; border-radius: 999px;
+    }
+    .art-fallback { color: var(--muted); font-size: 14px; }
+    .art-fallback a { color: var(--blue2); text-decoration: underline; }
+    .art-showcase :focus-visible, .art-lb :focus-visible { outline: 2px solid var(--blue2); outline-offset: 2px; }
+
+    /* Full-screen view */
+    .art-lb { position: fixed; inset: 0; z-index: 1000; background: rgba(5,5,5,0.96); display: none; flex-direction: column; }
+    .art-lb.open { display: flex; }
+    .art-lb-top { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; gap: 12px; color: var(--muted); font-size: 13px; }
+    .art-lb-stage { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; min-height: 0; padding: 0 64px; }
+    .art-lb-stage img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; }
+    .art-lb .art-nav { background: rgba(255,255,255,0.08); }
+    .art-lb-bottom { padding: 14px 16px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+    body.art-lock { overflow: hidden; }
+    @media (max-width: 640px) {
+      .art-showcase { padding: 16px; margin-top: 28px; }
+      .art-nav { width: 38px; height: 38px; font-size: 20px; }
+      .art-prev { left: 8px; }
+      .art-next { right: 8px; }
+      .art-thumb { flex-basis: 104px; }
+      .art-lb-stage { padding: 0 8px; }
+      .art-actions .art-btn { flex: 1 1 auto; }
+    }
   </style>
 </head>
 <body>
@@ -390,6 +478,7 @@
         <a href="#why">Why Us</a>
         <a href="#contact">Contact</a>
         <a href="/dispatch/">Daily Dispatch</a>
+        <a href="/gallery/">Gallery</a>
       </nav>
       <a class="nav-cta" href="tel:+919896918475">📞 Call Now</a>
     </div>
@@ -450,6 +539,38 @@
           <a class="btn btn-red" href="/dispatch/2026-12/">December 2026</a>
           <a class="btn btn-outline" href="/dispatch/2026-11/">November 2026</a>
           <a class="btn btn-outline" href="/dispatch/">Full archive</a>
+        </div>
+
+        <!-- ═══ EDITORIAL ART CAROUSEL ═══ -->
+        <div class="art-showcase" id="art-carousel" aria-roledescription="carousel" aria-label="VA Graphics editorial art">
+          <div class="art-head">
+            <div>
+              <h3>VA Graphics Editorial Art</h3>
+              <p>The artwork that opens each morning dispatch, gathered day by day. Browse through the mornings, revisit the dispatch each piece was published with, or save it as a desktop wallpaper.</p>
+            </div>
+            <a class="art-all" href="/gallery/">Browse full collection →</a>
+          </div>
+          <div id="art-body" hidden>
+            <div class="art-stage" id="art-stage">
+              <img id="art-img" alt="" />
+              <button class="art-nav art-prev" id="art-prev" type="button" aria-label="Previous artwork">‹</button>
+              <button class="art-nav art-next" id="art-next" type="button" aria-label="Next artwork">›</button>
+              <span class="art-count" id="art-count" aria-live="polite"></span>
+            </div>
+            <div class="art-bar">
+              <div class="art-meta">
+                <div class="art-date" id="art-date"></div>
+                <div class="art-cap" id="art-cap"></div>
+              </div>
+              <div class="art-actions">
+                <a class="art-btn" id="art-read" href="/dispatch/">Read dispatch</a>
+                <a class="art-btn art-btn-red" id="art-save" href="/gallery/" download>Save wallpaper</a>
+                <button class="art-btn" id="art-full" type="button">Full view</button>
+              </div>
+            </div>
+            <div class="art-thumbs" id="art-thumbs" aria-label="All artwork by date"></div>
+          </div>
+          <p class="art-fallback" id="art-fallback">Loading the editorial art… <a href="/gallery/">Browse full collection →</a></p>
         </div>
       </div>
     </section>
@@ -752,6 +873,31 @@
     </div>
   </footer>
 
+
+  <!-- ═══ EDITORIAL ART FULL VIEW ═══ -->
+  <div class="art-lb" id="art-lb" role="dialog" aria-modal="true" aria-label="Artwork full view" aria-hidden="true">
+    <div class="art-lb-top">
+      <span id="art-lb-count"></span>
+      <button class="art-btn" id="art-lb-close" type="button" aria-label="Close full view">✕ Close</button>
+    </div>
+    <div class="art-lb-stage">
+      <button class="art-nav art-prev" id="art-lb-prev" type="button" aria-label="Previous artwork">‹</button>
+      <img id="art-lb-img" alt="" />
+      <button class="art-nav art-next" id="art-lb-next" type="button" aria-label="Next artwork">›</button>
+    </div>
+    <div class="art-lb-bottom">
+      <div class="art-meta">
+        <div class="art-date" id="art-lb-date"></div>
+        <div class="art-cap" id="art-lb-cap"></div>
+      </div>
+      <div class="art-actions">
+        <a class="art-btn" id="art-lb-read" href="/dispatch/">Read dispatch</a>
+        <a class="art-btn art-btn-red" id="art-lb-save" href="/gallery/" download>Save wallpaper</a>
+        <button class="art-btn" id="art-lb-copy" type="button">Copy URL</button>
+      </div>
+    </div>
+  </div>
+
   <!-- ═══ STICKY MOBILE CTA ═══ -->
   <div class="sticky-mobile" role="navigation" aria-label="Quick contact">
     <a class="btn btn-red" href="tel:+919896918475" style="font-size:13px;">📞 Call</a>
@@ -763,5 +909,154 @@
     document.getElementById('yr').textContent = new Date().getFullYear();
   </script>
 
+
+  <script>
+  /* Editorial art carousel: reads /gallery/manifest.json */
+  (function () {
+    var root = document.getElementById('art-carousel');
+    if (!root) return;
+    var SITE = 'https://vag.vipulanand.in';
+    var items = [], idx = 0, lbOpen = false, lastFocus = null;
+    var $ = function (id) { return document.getElementById(id); };
+    function fileName(it) { return it.image.split('/').pop(); }
+    function dateText(it) { return it.dateLabel + (it.kind === 'weekly' ? ' · Weekly round-up' : ''); }
+
+    function show(i, scrollThumb) {
+      if (!items.length) return;
+      idx = (i + items.length) % items.length;
+      var it = items[idx];
+      var img = $('art-img');
+      img.classList.remove('loaded');
+      img.onload = function () { img.classList.add('loaded'); };
+      img.src = it.image; img.alt = it.title;
+      if (img.complete && img.naturalWidth) img.classList.add('loaded');
+      $('art-count').textContent = (idx + 1) + ' / ' + items.length;
+      $('art-date').textContent = dateText(it);
+      $('art-cap').textContent = it.caption;
+      $('art-read').href = it.dispatchUrl;
+      $('art-save').href = it.image;
+      $('art-save').setAttribute('download', fileName(it));
+      var thumbs = $('art-thumbs').children;
+      for (var k = 0; k < thumbs.length; k++) thumbs[k].setAttribute('aria-current', k === idx ? 'true' : 'false');
+      if (scrollThumb !== false && thumbs[idx]) {
+        var t = thumbs[idx], box = $('art-thumbs');
+        var left = t.offsetLeft - box.offsetLeft - (box.clientWidth - t.clientWidth) / 2;
+        box.scrollTo({ left: left, behavior: 'smooth' });
+      }
+      if (lbOpen) paintLb();
+      var next = items[(idx + 1) % items.length];
+      if (next) { var pre = new Image(); pre.src = next.image; }
+    }
+
+    function buildThumbs() {
+      var box = $('art-thumbs');
+      items.forEach(function (it, k) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'art-thumb';
+        b.setAttribute('aria-label', it.dateLabel + ': ' + it.title);
+        var im = document.createElement('img');
+        im.src = it.image; im.alt = ''; im.loading = 'lazy'; im.decoding = 'async';
+        var s = document.createElement('span');
+        s.textContent = it.dateLabel.replace(/ \d{4}$/, '') + (it.kind === 'weekly' ? ' · W' : '');
+        b.appendChild(im); b.appendChild(s);
+        b.addEventListener('click', function () { show(k); });
+        box.appendChild(b);
+      });
+    }
+
+    function paintLb() {
+      var it = items[idx];
+      var im = $('art-lb-img'); im.src = it.image; im.alt = it.title;
+      $('art-lb-count').textContent = (idx + 1) + ' / ' + items.length + ' · ' + it.width + '\u00d7' + it.height;
+      $('art-lb-date').textContent = dateText(it);
+      $('art-lb-cap').textContent = it.caption;
+      $('art-lb-read').href = it.dispatchUrl;
+      $('art-lb-save').href = it.image;
+      $('art-lb-save').setAttribute('download', fileName(it));
+    }
+    function openLb(from) {
+      if (!items.length) return;
+      lastFocus = from || document.activeElement;
+      lbOpen = true; paintLb();
+      $('art-lb').classList.add('open'); $('art-lb').setAttribute('aria-hidden', 'false');
+      document.body.classList.add('art-lock');
+      $('art-lb-close').focus();
+    }
+    function closeLb() {
+      lbOpen = false;
+      $('art-lb').classList.remove('open'); $('art-lb').setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('art-lock');
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    function copyText(text, btn) {
+      var done = function () {
+        var old = btn.getAttribute('data-label') || btn.textContent;
+        btn.setAttribute('data-label', old);
+        btn.textContent = 'Copied';
+        setTimeout(function () { btn.textContent = old; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { fallback(text); done(); });
+      } else { fallback(text); done(); }
+    }
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    fetch('/gallery/manifest.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('manifest ' + r.status); return r.json(); })
+      .then(function (data) {
+        items = Array.isArray(data) ? data : [];
+        if (!items.length) throw new Error('empty');
+        $('art-fallback').hidden = true;
+        $('art-body').hidden = false;
+        buildThumbs();
+        show(0, false);
+
+        $('art-prev').addEventListener('click', function () { show(idx - 1); });
+        $('art-next').addEventListener('click', function () { show(idx + 1); });
+        $('art-img').addEventListener('click', function () { openLb($('art-img')); });
+        $('art-full').addEventListener('click', function () { openLb(this); });
+        $('art-lb-close').addEventListener('click', closeLb);
+        $('art-lb-prev').addEventListener('click', function () { show(idx - 1); });
+        $('art-lb-next').addEventListener('click', function () { show(idx + 1); });
+        $('art-lb-copy').addEventListener('click', function () { copyText(SITE + items[idx].image, this); });
+        $('art-lb').addEventListener('click', function (e) {
+          if (e.target === $('art-lb') || e.target.classList.contains('art-lb-stage')) closeLb();
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && lbOpen) { closeLb(); return; }
+          if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+          var tag = (e.target && e.target.tagName) || '';
+          if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+          if (!lbOpen) {
+            var r = root.getBoundingClientRect();
+            if (r.bottom < 0 || r.top > window.innerHeight) return;
+          }
+          e.preventDefault();
+          show(e.key === 'ArrowLeft' ? idx - 1 : idx + 1);
+        });
+
+        [['art-stage'], ['art-lb']].forEach(function (pair) {
+          var el = $(pair[0]), x0 = null;
+          el.addEventListener('touchstart', function (e) { x0 = e.changedTouches[0].clientX; }, { passive: true });
+          el.addEventListener('touchend', function (e) {
+            if (x0 === null) return;
+            var dx = e.changedTouches[0].clientX - x0; x0 = null;
+            if (Math.abs(dx) > 40) show(dx < 0 ? idx + 1 : idx - 1);
+          }, { passive: true });
+        });
+      })
+      .catch(function () {
+        $('art-fallback').innerHTML = 'The editorial art could not be loaded here just now. <a href="/gallery/">Browse full collection →</a>';
+      });
+  })();
+  </script>
 </body>
 </html>
