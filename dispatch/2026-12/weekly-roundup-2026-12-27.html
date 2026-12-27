@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VA Graphics Weekly Roundup — December 21–27, 2026</title>
+<meta name="description" content="Seven-day public synthesis from Kurukshetra, Haryana and India covering Dec 21–27, 2026: macro rates, AI model wave, science &amp; clinical safety, developer trends, weather/AQI swings, and mandi prices.">
+<style>
+  :root {
+    --bg: #f6f3ed;
+    --paper: #fffdf9;
+    --paper-soft: #faf7f1;
+    --ink: #1d2421;
+    --muted: #5b635e;
+    --line: #e4ddd0;
+    --teal: #1d5958;
+    --teal-soft: #e9f2f1;
+    --terra: #b4532a;
+    --terra-soft: #fbf0eb;
+    --amber: #9a5b13;
+    --amber-soft: #fcf4e6;
+    --shadow: 0 2px 10px rgba(29, 36, 33, 0.05);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.58;
+    overflow-x: hidden;
+  }
+  a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: var(--terra); }
+  .container { max-width: 880px; margin: 0 auto; padding: 18px 16px 52px; }
+  .masthead {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .masthead-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .brand-logo { width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0; display: block; }
+  .brand-name { font-weight: 800; font-size: 1rem; letter-spacing: -0.01em; color: var(--ink); }
+  .brand-sub { font-size: 0.78rem; color: var(--muted); }
+  .subscribe-pill {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: var(--teal);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .subscribe-pill:hover { background: var(--terra); color: #fff; }
+  h1 {
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-size: clamp(1.55rem, 4.2vw, 2.35rem);
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    margin: 0 0 10px;
+    color: var(--ink);
+  }
+  .dek { font-size: clamp(0.95rem, 2.1vw, 1.08rem); color: var(--muted); margin: 0 0 16px; }
+  .hero-wrap {
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--paper-soft);
+  }
+  .hero-wrap img { width: 100%; height: auto; display: block; }
+  .hero-cap {
+    font-size: 0.76rem;
+    color: var(--muted);
+    padding: 8px 12px;
+    border-top: 1px solid var(--line);
+    background: var(--paper-soft);
+  }
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .kpi-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    box-shadow: var(--shadow);
+  }
+  .kpi-label {
+    font-size: 0.71rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .kpi-val {
+    font-family: Georgia, serif;
+    font-size: clamp(1.12rem, 2.8vw, 1.38rem);
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+  .kpi-note { font-size: 0.74rem; color: var(--muted); margin-top: 3px; }
+  .sub-callout {
+    background: var(--teal-soft);
+    border: 1px solid #c9dfde;
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 0.88rem;
+    margin-bottom: 22px;
+  }
+  .section { margin-bottom: 26px; }
+  .section-header {
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .section-kicker {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--terra);
+    margin-bottom: 2px;
+  }
+  .section-header h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.22rem, 2.8vw, 1.5rem);
+    line-height: 1.25;
+    margin: 0;
+  }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .card p { margin: 0 0 12px; font-size: 0.95rem; }
+  .card p:last-child { margin-bottom: 0; }
+  .card h3 { font-family: Georgia, serif; font-size: 1.06rem; margin: 0 0 8px; color: var(--ink); }
+  .card ul { margin: 0 0 12px; padding-left: 20px; }
+  .card li { margin-bottom: 8px; font-size: 0.94rem; }
+  .card li:last-child { margin-bottom: 0; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .mini-card {
+    background: var(--paper-soft);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .mini-card h4 { margin: 0 0 6px; font-family: Georgia, serif; font-size: 0.98rem; color: var(--ink); }
+  .mini-card p { margin: 0 0 8px; font-size: 0.89rem; line-height: 1.5; }
+  .mini-card p:last-child { margin-bottom: 0; }
+  .understand-box {
+    background: var(--teal-soft);
+    border: 1px solid #c9dfde;
+    border-left: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    line-height: 1.52;
+  }
+  .drivers-box {
+    background: var(--amber-soft);
+    border: 1px solid #ead8bc;
+    border-left: 4px solid var(--amber);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    line-height: 1.52;
+  }
+  .arc-box {
+    background: var(--terra-soft);
+    border: 1px solid #ebd2c7;
+    border-left: 4px solid var(--terra);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    line-height: 1.52;
+  }
+  .box-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+    color: var(--ink);
+  }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: 0.86rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th {
+    background: var(--paper-soft);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    font-weight: 700;
+  }
+  .chart-box {
+    background: var(--paper-soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px;
+    margin: 12px 0;
+  }
+  .chart-title {
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--teal);
+    margin-bottom: 8px;
+  }
+  .struct-list { list-style: none; padding: 0; margin: 8px 0 0; }
+  .struct-list li {
+    margin-bottom: 7px;
+    font-size: 0.89rem;
+    padding-left: 10px;
+    border-left: 2px solid var(--line);
+  }
+  .struct-key { font-weight: 700; color: var(--ink); }
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    background: var(--paper-soft);
+    border: 1px solid var(--line);
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .badge-up { color: #8c2d19; background: #fbf0eb; border-color: #ebd2c7; }
+  .badge-dn { color: #1d5958; background: #e9f2f1; border-color: #c9dfde; }
+  .glossary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .glossary-item {
+    background: var(--paper-soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.86rem;
+  }
+  .glossary-item strong { display: block; color: var(--teal); margin-bottom: 3px; font-size: 0.84rem; }
+  footer {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 680px) {
+    .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-2 { grid-template-columns: 1fr; }
+    .glossary-grid { grid-template-columns: 1fr; }
+    .container { padding: 12px 12px 40px; }
+    .card, .masthead { padding: 15px; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#1c1917;color:#d6d3d1;font:14px/1.4 system-ui,-apple-system,Segoe UI,Arial,sans-serif;padding:10px 16px;display:flex;gap:16px;flex-wrap:wrap"><a href="/dispatch/" style="color:#fbbf24;text-decoration:none">&larr; Daily Dispatch archive</a><a href="./" style="color:#d6d3d1;text-decoration:none">December 2026</a></div>
+<div class="container">
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="brand">
+        <svg class="brand-logo" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VA Graphics Daily Dispatch">
+  <rect width="64" height="64" rx="10" fill="#1d5958"/>
+  <rect x="6" y="6" width="52" height="52" rx="7" fill="none" stroke="#e4ddd0" stroke-width="1.5" opacity="0.5"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#fffdf9" letter-spacing="-1">VA</text>
+  <rect x="18" y="45" width="28" height="2.5" rx="1.25" fill="#b4532a"/>
+</svg>
+        <div>
+          <div class="brand-name">VA Graphics Weekly Roundup</div>
+          <div class="brand-sub">December 21&ndash;27, 2026 &middot; 7-Day Public Synthesis &amp; Archive Index</div>
+        </div>
+      </div>
+      <a class="subscribe-pill" href="https://vag.vipulanand.in/">Subscribe Free</a>
+    </div>
+    <h1>The Week in Calm Focus: Sticky 6.17% Inflation, Open-Weight Acceleration &amp; Rain Closing a Foggy Week</h1>
+    <p class="dek">Seven days of verified signal pulled together in one place&mdash;linking every daily edition in the archive, tracing the major threads across AI, science, web standards, Indian macro policy, and Kurukshetra&rsquo;s winter fields.</p>
+  </header>
+
+  <section class="kpi-strip" aria-label="Week at a glance">
+    <div class="kpi-card">
+      <div class="kpi-label">Editions Indexed</div>
+      <div class="kpi-val">7 Days</div>
+      <div class="kpi-note">Mon Dec 21 &ndash; Sun Dec 27, 2026</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">India CPI / Repo</div>
+      <div class="kpi-val">6.17% / 6.00%</div>
+      <div class="kpi-note">Real rate held at &minus;0.17 pp</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Peak / Close AQI</div>
+      <div class="kpi-val">500 &rarr; 378</div>
+      <div class="kpi-note">NDTV Dec 24 peak vs. Sun AM</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Ladwa Mushroom</div>
+      <div class="kpi-val">&rupee;140 / kg</div>
+      <div class="kpi-note">All-India median: &rupee;103/kg</div>
+    </div>
+  </section>
+
+  <div class="sub-callout">
+    <strong>Continuity &amp; archive:</strong> Subscribe for daily editions at <a href="https://vag.vipulanand.in/">vag.vipulanand.in</a> or <a href="mailto:va@vipulanand.in">va@vipulanand.in</a>. Direct links to this week&rsquo;s daily files are indexed below.
+  </div>
+
+  <!-- 1. 7-DAY ARCHIVE INDEX -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-kicker">Archive Continuity</span>
+      <h2>Daily Editions &mdash; December 21&ndash;27, 2026</h2>
+    </div>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Edition</th>
+              <th>Core Themes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mon, Dec 21</td>
+              <td><a href="https://drive.google.com/file/d/1JKakH03HjqgOcoxqaqE5b26IpeH6-CFS/view?usp=drivesdk">2026-12-21.html</a></td>
+              <td>Dense fog &amp; Gita Mahotsav holiday, Hormuz tanker mines, INTELLECT-4, Vending-Bench 3, Haryana mandi rates</td>
+            </tr>
+            <tr>
+              <td>Tue, Dec 22</td>
+              <td><a href="https://drive.google.com/file/d/1VfkEbwXjuYz1VoMoJ0x8a1KnPofKiiWn/view?usp=drivesdk">2026-12-22.html</a></td>
+              <td>Winter Solstice &amp; National Mathematics Day, Opus 5.6, OpenAI EIM1 drift, TypeScript model fallbacks, fertilizer update</td>
+            </tr>
+            <tr>
+              <td>Wed, Dec 23</td>
+              <td><a href="https://drive.google.com/file/d/1ap1FoRXjeEJqB3-j9kyvhkebNXfY5tOg/view?usp=drivesdk">2026-12-23.html</a></td>
+              <td>Mid-week macro &amp; policy ledger, global tech chip controls, Kurukshetra winter cold &amp; fog progression</td>
+            </tr>
+            <tr>
+              <td>Thu, Dec 24</td>
+              <td><a href="https://drive.google.com/file/d/1YxvYEo0kJgC-Vf09OdL2Zk-HpYTH86zR/view?usp=drivesdk">2026-12-24.html</a></td>
+              <td>NDTV AQI spike hits 500 peak at 11:31 PM, holiday-shortened markets, pre-Christmas trade &amp; agriculture context</td>
+            </tr>
+            <tr>
+              <td>Fri, Dec 25</td>
+              <td><a href="https://drive.google.com/file/d/1VELtOD_OanEh_ajee1JGQpL0z1nbdfbH/view?usp=drivesdk">2026-12-25.html</a></td>
+              <td>Christmas closure (Day 1/3), US&ndash;China 6-month trade truce, chitin microplastic sponge, Gita Mahotsav finale</td>
+            </tr>
+            <tr>
+              <td>Sat, Dec 26</td>
+              <td><a href="https://drive.google.com/file/d/1kj-uGb4UAiq-VicHGbdS4486Kf3J7WN0/view?usp=drivesdk">2026-12-26.html</a></td>
+              <td>Veer Bal Diwas, Hailstorm Orange Alert, Grok 4.8 1.8T looped, Hy4.1 Flash, 16-agent coding benchmarks, Dec 25 Agmarknet</td>
+            </tr>
+            <tr>
+              <td>Sun, Dec 27</td>
+              <td><strong>2026-12-27.html</strong> (Today)</td>
+              <td>Steady Sunday rain, Mistral Discovery lab, medical chatbot pushback study, Ling-3.3-flash MIT, WebMCP &amp; JSW #816</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. BIG FIVE WEEKLY ARCS -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-kicker">Seven-Day Synthesis</span>
+      <h2>Five Threads That Defined the Week</h2>
+    </div>
+    <div class="card">
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>1. AI Shifts From Training Size to Loops, Agents &amp; Open Weights</h4>
+          <p>Grok 4.8 moved to a 1.8T looped architecture, Ant released MIT-licensed <strong>Ling-3.3-flash</strong> (560B MoE / 25B active), Tencent opened Hy4.1 Flash weights, and Microsoft&rsquo;s 16-agent setup beat a single agent for ~43% less cost. Databricks flagged open-weight models surpassing 30% of token share, while API pricing datasets proved output-to-input ratios (2&times;&ndash;8.3&times;) dominate real bills.</p>
+        </div>
+        <div class="mini-card">
+          <h4>2. Verification Over Fluency in Science &amp; Clinical AI</h4>
+          <p>A <em>Science</em> study (<a href="https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance">Harvard</a> / <a href="https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance">Weill Cornell</a>) showed chatbots dropped safe medical advice from 96% to 17% under pushback. <a href="https://asirex.in/news/mistral-discovery-ai-science-team-cern">Mistral Discovery</a> pledged open solver traces with CERN, CNRS, and INRIA. Meanwhile, DRC&rsquo;s <em>Bundibugyo</em> Ebola outbreak crossed 7,021 deaths (<a href="https://newsonair.gov.in/ebola-outbreak-death-toll-in-dr-congo-crosses-7000/">Akashvani</a>).</p>
+        </div>
+        <div class="mini-card">
+          <h4>3. Web Standards Absorb Agent &amp; Debugging Workflows</h4>
+          <p><a href="https://ppc.land/webmcp/">WebMCP</a> (<code>document.modelContext.registerTool()</code>) emerged as the clearest browser-native proposal for agentic sites, backed by Chrome/Edge origin trials and Shopify&rsquo;s 10 Liquid tools&mdash;though opposed by WebKit. <a href="https://developer.chrome.com/blog/new-in-devtools-december-2026">Chrome DevTools Dec 2026</a> added ECMA-426 original variable scopes and WebMCP audits, capping a transformative year reviewed in <a href="https://javascriptweekly.com/">JSW #816</a>.</p>
+        </div>
+        <div class="mini-card">
+          <h4>4. Sticky Food Inflation Meets Tighter Geopolitics</h4>
+          <p>India&rsquo;s provisional November CPI stayed at <strong>6.17% YoY</strong> (CFPI food 9.04%) against a <strong>6.00% RBI Repo Rate</strong> (&minus;0.17 pp real rate). Globally, the US&ndash;China 6-month trade truce coincided with new pending AI-chip curbs and US grid-equipment rules, while Ukraine&rsquo;s 48-hour Christmas truce ended with fresh Kyiv strikes.</p>
+        </div>
+      </div>
+
+      <div class="drivers-box">
+        <span class="box-label">5. Kurukshetra Ground Reality &mdash; Weather, Air &amp; Farm Economy</span>
+        The week opened with dense fog and concluded with a western disturbance bringing Saturday hail alerts and Sunday rain (21&deg;C / 14&deg;C), ahead of a sharp mid-week chill (6&deg;C lows by Dec 30). Air quality swung violently from an NDTV 7-day peak of <strong>500</strong> (Dec 24) to 314 (Dec 26) and 378 (Dec 27). On the farm front, GoI confirmed adequate Rabi fertilizer stocks (<a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353314&reg=6&lang=1">PIB</a>; Urea &rupee;266.50 / DAP &rupee;1,350), Haryana engaged sugarcane growers on &rupee;600/qtl demands (<a href="https://www.chinimandi.com/haryana-government-proposes-december-26-meeting-with-sugarcane-farmers-over-price-hike-demand/">ChiniMandi</a>), and wholesale button mushrooms held steady (<a href="https://mushroombazaar.com/prices">Agmarknet</a>: Ladwa &rupee;140/kg, Thanesar &rupee;100/kg, all-India median &rupee;103/kg).
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. DOCUMENTED SOURCE LEDGER -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-kicker">Reference Ledger</span>
+      <h2>Key Clickable Sources Cited This Week</h2>
+    </div>
+    <div class="card">
+      <ul>
+        <li><strong>Weather &amp; AQI:</strong> <a href="https://www.ndtv.com/weather/kurukshetra-weather-forecast-today">NDTV Weather</a> &middot; <a href="https://www.ndtv.com/aqi/kurukshetra">NDTV AQI</a> &middot; <a href="https://www.indiatoday.in/weather/kurukshetra-air-quality-index-aqi-today">India Today Sector-7</a> &middot; <a href="https://www.accuweather.com/en/in/kurukshetra/3593906/air-quality-index/3593906">AccuWeather</a> &middot; <a href="https://www.iqair.com/in-en/air-quality/india/haryana/kurukshetra">IQAir</a></li>
+        <li><strong>Science &amp; Public Health:</strong> <a href="https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance">Harvard Medical School</a> &middot; <a href="https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance">Weill Cornell Medicine</a> &middot; <a href="https://casrai.org/news/ai-chatbots-abandon-medical-advice-science-2026">CASRAI Summary</a> &middot; <a href="https://asirex.in/news/mistral-discovery-ai-science-team-cern">Mistral Discovery / CERN</a> &middot; <a href="https://newsonair.gov.in/ebola-outbreak-death-toll-in-dr-congo-crosses-7000/">Akashvani News (Ebola)</a></li>
+        <li><strong>Developer &amp; Web Standards:</strong> <a href="https://ppc.land/webmcp/">PPC Land &mdash; WebMCP</a> &middot; <a href="https://developer.chrome.com/blog/new-in-devtools-december-2026">Chrome DevTools Dec 2026</a> &middot; <a href="https://javascriptweekly.com/">JavaScript Weekly #816</a></li>
+        <li><strong>Agriculture, Fertilizer &amp; Mandis:</strong> <a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353314&reg=6&lang=1">PIB Fertilizer Reply</a> &middot; <a href="https://www.financialexpress.com/policy/economy-war-crippled-fertiliser-supplies-alternative-sourcing-saved-the-day-4419505/">Financial Express</a> &middot; <a href="https://www.chinimandi.com/haryana-government-proposes-december-26-meeting-with-sugarcane-farmers-over-price-hike-demand/">ChiniMandi</a> &middot; <a href="https://mushroombazaar.com/prices">MushroomBazaar Agmarknet Board</a></li>
+        <li><strong>Banking &amp; Holidays:</strong> <a href="https://www.jagranjosh.com/general-knowledge/christmas-2026-bank-holiday-today-to-remain-closed-for-3-days-check-affected-banking-services-and-reopening-date-1820015232-1">Jagran Josh</a> &middot; <a href="https://www.business-standard.com/india-news/christmas-2026-is-dec-25-a-public-holiday-in-india-check-banks-schools-nc-126122400450_1.html">Business Standard</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    VA Graphics Weekly Roundup &middot; December 21&ndash;27, 2026 &middot; Public Edition &middot; Subscribe at <a href="https://vag.vipulanand.in/">vag.vipulanand.in</a> &middot; Contact: <a href="mailto:va@vipulanand.in">va@vipulanand.in</a>
+  </footer>
+
+</div>
+</body>
+</html>
