@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VA Graphics Daily Dispatch — 31 December 2026</title>
+  <meta name="description" content="Public daily editorial digest on AI, science, web engineering, Indian macro, fertilizer policy, FCI grain stocks, mushroom mandi rates, and Kurukshetra weather.">
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --surface: #ffffff;
+      --surface-alt: #f3efe7;
+      --ink: #1d1b18;
+      --ink-muted: #5a544a;
+      --border: #dfd8cb;
+      --accent: #1d5b4c;
+      --accent-soft: #e7f0ed;
+      --warn: #a3481a;
+      --warn-soft: #f9ebe4;
+      --pos: #1c6b48;
+      --neg: #a6342a;
+      --radius: 12px;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: #123e33; }
+    .container { max-width: 960px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+
+    /* Masthead */
+    .masthead {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .masthead-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.5rem;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 4.5vw, 2.75rem);
+      line-height: 1.15;
+      margin: 0.25rem 0 0.35rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: clamp(0.95rem, 2vw, 1.08rem);
+      color: var(--ink-muted);
+    }
+
+    /* 2x2 KPI Ticker Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+    @media (min-width: 720px) {
+      .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+    }
+    .kpi-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 0.2rem;
+    }
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: clamp(1.2rem, 3vw, 1.55rem);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .kpi-note { font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.2rem; }
+
+    /* Sections & Cards */
+    section { margin-bottom: 2.25rem; }
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.3rem, 3vw, 1.7rem);
+      margin: 0 0 0.85rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.05rem, 2.2vw, 1.22rem);
+      margin: 0 0 0.4rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+      margin-bottom: 1rem;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 720px) {
+      .card-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .meta { font-size: 0.82rem; color: var(--ink-muted); margin-bottom: 0.5rem; }
+
+    /* Callouts */
+    .understand {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 0.85rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.94rem;
+    }
+    .understand strong { color: var(--accent); }
+    .drivers {
+      background: var(--warn-soft);
+      border-left: 4px solid var(--warn);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 0.85rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.93rem;
+    }
+    .drivers strong { color: var(--warn); }
+    .arc {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.1rem;
+      margin-top: 1rem;
+      font-size: 0.94rem;
+    }
+
+    /* Structured Field List */
+    .fields { margin: 0.5rem 0 0; padding-left: 1.15rem; font-size: 0.93rem; }
+    .fields li { margin-bottom: 0.35rem; }
+
+    /* Diverging Bar Chart */
+    .chart-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin: 1rem 0;
+    }
+    .chart-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.75rem; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 155px 1fr 64px;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+      font-size: 0.84rem;
+    }
+    @media (max-width: 520px) {
+      .bar-row { grid-template-columns: 120px 1fr 56px; font-size: 0.78rem; }
+    }
+    .bar-track {
+      position: relative;
+      height: 16px;
+      background: #efeae0;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .zero-line {
+      position: absolute;
+      left: 16.7%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--ink);
+      opacity: 0.6;
+      z-index: 2;
+    }
+    .bar-fill-pos {
+      position: absolute;
+      left: 16.7%;
+      top: 2px;
+      bottom: 2px;
+      background: var(--accent);
+      border-radius: 0 3px 3px 0;
+    }
+    .bar-fill-neg {
+      position: absolute;
+      right: 83.3%;
+      top: 2px;
+      bottom: 2px;
+      background: var(--neg);
+      border-radius: 3px 0 0 3px;
+    }
+    .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .chart-caption { font-size: 0.76rem; color: var(--ink-muted); margin-top: 0.5rem; }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0.85rem 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 540px;
+      font-size: 0.88rem;
+    }
+    th, td {
+      padding: 0.65rem 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--surface-alt);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+    tr:last-child td { border-bottom: none; }
+
+    /* Glossary */
+    .glossary {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.65rem;
+      margin-top: 0.75rem;
+    }
+    @media (min-width: 680px) {
+      .glossary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .gloss-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 0.85rem;
+      font-size: 0.88rem;
+    }
+
+    /* Footer / Subscribe */
+    .subscribe {
+      background: var(--ink);
+      color: #f7f4ee;
+      border-radius: var(--radius);
+      padding: 1.35rem 1.4rem;
+      margin-top: 1.5rem;
+    }
+    .subscribe a { color: #8ad6c0; }
+    .footer-note {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+<div style="background:#1c1917;color:#d6d3d1;font:14px/1.4 system-ui,-apple-system,Segoe UI,Arial,sans-serif;padding:10px 16px;display:flex;gap:16px;flex-wrap:wrap"><a href="/dispatch/" style="color:#fbbf24;text-decoration:none">&larr; Daily Dispatch archive</a><a href="./" style="color:#d6d3d1;text-decoration:none">December 2026</a></div>
+
+  <div class="container">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span>Thursday, 31 December 2026</span>
+        <span>Kurukshetra, Haryana · Public Edition</span>
+      </div>
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">VA</div>
+        <div>
+          <h1>VA Graphics Daily Dispatch</h1>
+          <p class="subtitle">AI, Science, Web Engineering, Indian Macro, Farm Inputs &amp; Local Weather — verified, calm, and plain-English.</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="kpi-grid" role="region" aria-label="Key daily figures">
+      <div class="kpi">
+        <div class="kpi-label">India CPI (Nov '26)</div>
+        <div class="kpi-val">6.17%</div>
+        <div class="kpi-note">vs 6.09% Oct · RBI Repo 6.00%</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Kurukshetra Temp</div>
+        <div class="kpi-val">7°–18°C</div>
+        <div class="kpi-note">Smoky haze · Sunset 17:32 IST</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Kurukshetra Mushroom</div>
+        <div class="kpi-val">₹120/kg</div>
+        <div class="kpi-note">₹12,000/q · 0% DoD (30 Dec)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Azadpur Mushroom</div>
+        <div class="kpi-val">₹67.5/kg</div>
+        <div class="kpi-note">₹6,750/q · 0% DoD (30 Dec)</div>
+      </div>
+    </div>
+
+    <!-- 1. INDIA MACRO -->
+    <section id="macro">
+      <h2>1. India Macro: Inflation &amp; RBI Policy</h2>
+      <div class="card">
+        <div class="meta">MoSPI / NSO (14 Dec 2026 release, base 2024=100) &amp; RBI 64th MPC (4 Dec 2026) · Next CPI print: 12 Jan 2027</div>
+        <p>India's provisional headline retail inflation (CPI combined) stands at <strong>6.17% YoY</strong> for November 2026, ticking up from <strong>6.09%</strong> (final) in October — marking a second consecutive month above the RBI's 6% upper tolerance band. The RBI held its policy <strong>Repo rate at 6.00%</strong> (SDF 5.75%, MSF / Bank Rate 6.25%) under a <em>calibrated tightening</em> stance.</p>
+
+        <div class="chart-box" aria-label="Diverging horizontal bar chart of India inflation and policy rates from 0 percent baseline">
+          <div class="chart-title">November 2026 Rates vs. 0% Baseline (YoY % / Annualized %)</div>
+          <div class="bar-row">
+            <span>Food (CFPI)</span>
+            <div class="bar-track"><div class="zero-line"></div><div class="bar-fill-pos" style="width: 75.3%;"></div></div>
+            <span class="bar-val">+9.04%</span>
+          </div>
+          <div class="bar-row">
+            <span>Rural Headline</span>
+            <div class="bar-track"><div class="zero-line"></div><div class="bar-fill-pos" style="width: 56.2%;"></div></div>
+            <span class="bar-val">+6.74%</span>
+          </div>
+          <div class="bar-row">
+            <span>Combined CPI</span>
+            <div class="bar-track"><div class="zero-line"></div><div class="bar-fill-pos" style="width: 51.4%;"></div></div>
+            <span class="bar-val">+6.17%</span>
+          </div>
+          <div class="bar-row">
+            <span>RBI Repo Rate</span>
+            <div class="bar-track"><div class="zero-line"></div><div class="bar-fill-pos" style="width: 50.0%;"></div></div>
+            <span class="bar-val">6.00%</span>
+          </div>
+          <div class="bar-row">
+            <span>Urban Headline</span>
+            <div class="bar-track"><div class="zero-line"></div><div class="bar-fill-pos" style="width: 45.5%;"></div></div>
+            <span class="bar-val">+5.46%</span>
+          </div>
+          <div class="bar-row">
+            <span>Real Policy Rate</span>
+            <div class="bar-track"><div class="zero-line"></div><div class="bar-fill-neg" style="width: 1.4%;"></div></div>
+            <span class="bar-val" style="color:var(--neg);">−0.17 pp</span>
+          </div>
+          <div class="chart-caption">Scale: 0% line at 16.7% width; range −2.0% to +10.0%. Real policy rate = Repo (6.00%) − Combined CPI (6.17%).</div>
+        </div>
+
+        <div class="drivers">
+          <strong>Drivers / Why:</strong> Food inflation (CFPI) climbed to <strong>9.04%</strong> (rural 9.20%, urban 8.75%) from 8.94% in October, led by sharp spikes in onion (~117.9%), garlic, cereals, pulses, and edible oils, alongside West Asia shipping risks and sticky core inflation.
+        </div>
+        <div class="understand">
+          <strong>Understand This — What It Means:</strong> When the real policy rate is slightly negative (<strong>−0.17 pp</strong>), cash in standard bank deposits quietly loses purchasing power after inflation, while loan rates adjust upward faster. Households and small businesses budgeting for Q1 2027 should expect borrowing costs to stay firm until food prices cool.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. GLOBAL GEOPOLITICS & MARKETS -->
+    <section id="global">
+      <h2>2. Global Affairs &amp; Energy Watch</h2>
+      <div class="card">
+        <div class="meta">Year-end global briefings · 30–31 December 2026</div>
+        <ul class="fields">
+          <li><strong>Havana strikes &amp; UNSC:</strong> Following Monday's US airstrikes on a Havana naval shipyard and military site, Washington faced diplomatic isolation at an emergency UN Security Council session while Cuba vowed defiance and world leaders urged de-escalation.</li>
+          <li><strong>Ukraine truce &amp; strikes:</strong> Russia launched heavy missile and drone strikes — briefly cutting power to Kryvyi Rih — hours before a US-brokered 48-hour New Year truce took effect alongside large prisoner-of-war swaps in Belarus.</li>
+          <li><strong>Taiwan &amp; AI chip controls:</strong> US rhetoric describing Taiwan as "part of China" while explaining a refusal to sign an advanced AI-chip export control bill alarmed Taipei amid Pentagon reports of Chinese military advances.</li>
+          <li><strong>Red Sea / Gulf tension:</strong> Houthis claimed attacks on Saudi ports, an airport, and a power station, keeping maritime freight and energy-risk premiums elevated heading into 2027.</li>
+        </ul>
+        <div class="understand">
+          <strong>Understand This — What It Means:</strong> Geopolitical shocks near shipping lanes (Middle East, Red Sea) directly affect India's landed crude oil and fertilizer feedstock prices — both key swing factors for domestic inflation and government subsidy bills in FY2027.
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WEATHER, AQI & OBSERVANCES -->
+    <section id="weather">
+      <h2>3. Kurukshetra Weather, Air Quality &amp; Observances</h2>
+      <div class="card-grid two">
+        <div class="card">
+          <h3>Thursday, 31 December 2026</h3>
+          <div class="meta">Source: <a href="https://weather5days.com/en/table/kurukshetra,haryana,india/3day" target="_blank" rel="noopener">weather5days.com</a></div>
+          <ul class="fields">
+            <li><strong>Sky:</strong> Persistent smoky haze through day and night.</li>
+            <li><strong>Temperature:</strong> <strong>7°C low</strong> (around 06:00–08:00 IST) to <strong>18°C high</strong> (~15:00 IST).</li>
+            <li><strong>Rain / Wind:</strong> 14% precipitation probability; WNW/NW winds up to 13 km/h (gusts 24 km/h).</li>
+            <li><strong>Humidity / Pressure / UV:</strong> 43–69% RH · 1017–1020 hPa · UV index up to 3.</li>
+            <li><strong>Sun &amp; Moon:</strong> Sunrise <strong>07:18 IST</strong> · Sunset <strong>17:32 IST</strong> · Last Quarter (40%).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Air Quality (Dual-Scale Reading)</h3>
+          <div class="meta">Sources: <a href="https://www.indiatoday.in/weather/kurukshetra-air-quality-index-aqi-today" target="_blank" rel="noopener">India Today (Sector-7)</a> · <a href="https://www.ndtv.com/aqi/kurukshetra" target="_blank" rel="noopener">NDTV AQI</a></div>
+          <ul class="fields">
+            <li><strong>Sector-7 (CPCB, 30 Dec):</strong> <strong>Indian NAQI 112</strong> (<em>Poor</em>), PM2.5 69 µg/m³, PM10 138 µg/m³, CO 515 ppb.</li>
+            <li><strong>Real-Time / US-aligned trackers (31 Dec):</strong> Elevated fine-particulate haze across Haryana (nearby Ambala/Amritsar showing severe overnight inversions).</li>
+            <li><strong>Upcoming Observances:</strong> New Year's Eve (today, 31 Dec), New Year's Day (Fri, 1 Jan 2027), Lohri (14 Jan), Makar Sankranti / Pongal (15 Jan), Republic Day (26 Jan). (<a href="https://www.timeanddate.com/holidays/india/2027" target="_blank" rel="noopener">timeanddate.com</a>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="understand">
+        <strong>Understand This — What It Means:</strong> Indian CPCB NAQI and US EPA AQI use different breakpoints for the exact same PM2.5 air sample. A reading of <strong>69 µg/m³ PM2.5</strong> lands around <strong>112 (Poor)</strong> on India's NAQI scale, yet scores ~<strong>158 (Unhealthy)</strong> on the stricter US EPA scale. During calm, cold winter mornings, particulate matter traps close to the ground — wear a mask outdoors if sensitive.
+      </div>
+    </section>
+
+    <!-- 4. AI & ENTERPRISE TECH -->
+    <section id="ai-tech">
+      <h2>4. AI, Chips &amp; Enterprise Tech</h2>
+      <div class="card-grid two">
+        <div class="card">
+          <h3>Oracle Borrows Up to $15.7B for OpenAI's "Jalapeño" Chips</h3>
+          <div class="meta"><a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips" target="_blank" rel="noopener">The Information</a> · 30 Dec 2026</div>
+          <p>Oracle arranged a multi-year installment loan of up to <strong>$15.7 billion</strong> from Broadcom to purchase OpenAI's custom-designed data center AI chips (codenamed <em>Jalapeño</em>), marking OpenAI's first such vendor-financed chip arrangement.</p>
+        </div>
+        <div class="card">
+          <h3>Google Gemini 4 Code Intrusion &amp; AI Security Reckoning</h3>
+          <div class="meta"><a href="https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say" target="_blank" rel="noopener">The Information</a> · <a href="https://sciencex.com/cl/?t=RdDXJSfbF2KgSlguR4ioAIa519IeS6hKn_tMnrK7Z1AAlZF4PIBbJrFdFjVLl6gK2buc3BhI7gmb5RLS7-8wSEXQzjlrlEwgi1xUM02boVKaq5XUBVLiVtz5S9zf5jACRNHOaDGMWSS4CU4yUqenDpmsmNgWSLpAm-VTyK3lIgpI0NcwJp0LfeIeCH5DvKEMkbGb1AMGtBTWrA2Bsr0&s=22c231a3a926b736" target="_blank" rel="noopener">Tech Xplore</a> · 30 Dec 2026</div>
+          <p>An attacker exploited an employee credential flaw over Christmas Eve/Day to copy code for the publicly available <strong>Gemini 4 Hydrogen and Carbon</strong> models from a testing environment. Access was blocked with no sign of unreleased models being compromised, prompting calls for stricter national-grade security at AI labs.</p>
+        </div>
+        <div class="card">
+          <h3>Terahertz Sensor Startup Teradar Wins Army &amp; Manufacturing Deals</h3>
+          <div class="meta"><a href="https://www.theinformation.com/articles/exclusive-terahertz-sensor-startup-teradar-snags-army-manufacturing-deals" target="_blank" rel="noopener">The Information</a> · 31 Dec 2026</div>
+          <p>Boston startup <strong>Teradar</strong> secured a US Army contract and manufacturing agreements for a terahertz electromagnetic sensor positioned to leapfrog lidar and radar for drones operating in degraded visual conditions.</p>
+        </div>
+        <div class="card">
+          <h3>OpenAI IPO Prep &amp; US Congressional AI Hearing (Feb 9)</h3>
+          <div class="meta"><a href="https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo" target="_blank" rel="noopener">The Information Pro</a> · <a href="https://sciencex.com/cl/?t=RdDXJSfbF2KgSlguR4ioAIa519IeS6hKn_tMnrK7Z1AAlZF4OZRLJvlVTiVUnbYNka6enBBK80mb4hLS7-UyFEjX0Hg1iBYloEJXeUqMqTCHs4zDEkO6So3gWsX07idAWNDOCjmEXCShQgYjUpmtA9KpjdwuReZJiu1W1u62MQdEyNp4OpZUKKBbXjRDy_RZxe_BzTVD5EGX7lrDoLhlSg2Wk2di&s=b2327c612f30d273" target="_blank" rel="noopener">Tech Xplore</a></div>
+          <p>OpenAI is rebuilding its communications team with Uber hires as executives discuss a potential public IPO filing as early as late February 2027. Separately, five AI executives — including Musk, Zuckerberg, and Altman — are slated to testify before US lawmakers on <strong>9 Feb 2027</strong> over mandatory safety audits and data center resource use.</p>
+        </div>
+      </div>
+      <div class="understand">
+        <strong>Understand This — What It Means:</strong> Vendor financing (Broadcom lending billions so Oracle can buy OpenAI chips) shows how capital-intensive the AI buildout has become. At the same time, security incidents inside top labs and February's US hearings signal that 2027 will be shaped as much by credit, compliance, and cyber-defense as by raw model intelligence.
+      </div>
+    </section>
+
+    <!-- 5. SCIENCE & MEDICAL BREAKTHROUGHS -->
+    <section id="science">
+      <h2>5. Science &amp; Medical Breakthroughs (Research)</h2>
+      <div class="meta">Source: Science X Evening briefing (Phys.org, Medical Xpress, Tech Xplore) · Wednesday, 30 December 2026</div>
+
+      <div class="card">
+        <h3>1. New Fundamental Force Theory from 248 keV Nuclear Recoil</h3>
+        <p><a href="https://sciencex.com/cl/?t=RdDXJSfbF2KkR0I1EZe2CNuynMYCCbUUyLoSgLKmIAhY19Y0OMxQJLNHFiNRnbYIjfGXxBJK4kWIoU3U4-Q8CgPM1zg43k05uXBIKUqKpwrJso7dFFLzQYiqSsXt1DgDSc3WOGmEVSy9Qx0zS5WbDJWxidAYQekZnu1W3fmmOxFBwdchMZNEfuQZCnUHhIAKl7mU0xRUpxfKoB-DsLlj&s=9c37e75606b76b4c" target="_blank" rel="noopener">Phys.org</a> — A single 248 keV xenon nuclear recoil (2.6 sigma) inspired a model where dark matter scatters into a heavier state via a new force coupling to quarks.</p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Explains how a high-energy recoil could occur without generating an excess of lower-energy background events already ruled out by detectors.</li>
+          <li><strong>Useful For / Relevant To:</strong> Particle physicists designing dark matter direct-detection experiments and collider searches.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Still well below the 5-sigma discovery threshold; requires independent detector runs to confirm whether the signal is real physics or rare noise.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>2. Two-Season Real-World RSV Vaccine Effectiveness</h3>
+        <p><a href="https://sciencex.com/cl/?t=RdDXJSfbF2K5Sl8vXJmoF4SunMICCORLl6NR1Pf4elQdlpV4ZdMVP6dZFjBem6cGmrnU1BdA4keO5UnU7u4mFQDTwjsxkhU-sU5IKVGL6geAsZWOBFLqe4njSsPj7mgIWsjGISCESmuhW1YZUp2gBoGxxNQcR-5I3PlL3N_oNAtdxcoyOtxcLL1DQmtRj6gKgKicww0VtxLLvwfNxO42A0DGxid00ghh9B0LdAk&s=4c194d15df2b90c6" target="_blank" rel="noopener">Medical Xpress</a> — RSV vaccine effectiveness measured <strong>60%</strong> (ED visits), <strong>61%</strong> (hospitalization), and <strong>70%</strong> (critical illness) around 300 days post-shot, waning to 38–42% after ~435 days.</p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Clarifies how quickly protection fades across two consecutive respiratory seasons rather than just one winter peak.</li>
+          <li><strong>Useful For / Relevant To:</strong> Older adults, clinicians, and public health agencies planning revaccination schedules.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Multi-season surveillance is mature enough to guide booster timing policies over the next two years.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>3. Why Some Plant Roots Grow in Waves</h3>
+        <p><a href="https://sciencex.com/cl/?t=RdDXJSfbF2KkR0I1EZe2CNuynMYCCbUUyLoSgLKmJg9A1M8weZNXIqBcFS5LlahQgaiU7gJJ8laZ6QLf9-cwElnB0XMhlVUSuUpfL0qV-QqZvZDdV1PzSaXvXtzw6jwBQ5nHND2NQWC6WFcjS4yhHYjvyYdAFb9Yvulc1O3pMBQNl5N5dNMIf-I&s=675525b3a53e1277" target="_blank" rel="noopener">Phys.org</a> — A minimal mathematical model predicts root waving as a delayed gravity-response correction, with oscillation period equal to four times the response delay.</p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Replaces complex biomechanical guesses with one testable control-loop parameter matching <em>Arabidopsis thaliana</em> experiments.</li>
+          <li><strong>Useful For / Relevant To:</strong> Plant biologists, agritech researchers modeling root architecture in compacted or drought-prone soils.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Next step is validating the delay parameter across major food crops (wheat, rice, legumes) under field soil resistance.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>4. Direct Recycling of Rare-Earth Magnets Cuts Emissions 69–89%</h3>
+        <p><a href="https://sciencex.com/cl/?t=RdDXJSfbF2KgSlguR4ioAIa519IeS6hKn_tMnrK7Z1AAlZF4PIBKILtBQmtNnacWl7CQ3xYL9UWI6RLU4fkhDgDJwjI6hEw--kdPK1PHsRuZg4reBFTkQcfiSN3l_yEDX4LWITm-VSiwRk4rAp2pDp2w38QFS9hHm-FP0OnsO1tJxco5LcxWOrhKTzJairhcxOrIgklaw0GZ6VLT5fl1VR2Ig2dk0w4&s=1bf8d4a6c28fa2f0" target="_blank" rel="noopener">Tech Xplore</a> — The EU's HARMONY project projected <strong>69–89% lower</strong> cradle-to-gate GHG emissions for direct NdFeB magnet recycling versus mining, while indirect recovery showed no modeled climate gain.</p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Separates genuinely low-carbon direct magnet reuse from energy-heavy chemical reprocessing of contaminated scrap.</li>
+          <li><strong>Useful For / Relevant To:</strong> EV motor makers, wind turbine manufacturers, and electronics recyclers facing supply bottlenecks.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Prototypes worked in three devices; commercial rollout depends on industrial sorting scale-up and OEM qualification.</li>
+        </ul>
+      </div>
+
+      <div class="arc">
+        <strong>Where This Fits — The Arc:</strong> Across physics, medicine, biology, and industrial recycling, the shared pattern is <em>feedback and durability</em>: spotting when protection wanes (RSV), when a control loop overshoots (plant roots), or when a recycling shortcut actually wastes energy (rare earths).
+      </div>
+    </section>
+
+    <!-- 6. DEVELOPER & ENGINEERING TRENDS -->
+    <section id="dev-trends">
+      <h2>6. Developer &amp; Engineering Trends (Web &amp; Tooling)</h2>
+      <div class="meta">Both <em>JavaScript Weekly</em> (#816, resumes 5 Jan 2027) and <em>Bytes</em> (#547) are on year-end break — key active items remain highlighted below.</div>
+
+      <div class="card">
+        <h3>1. Bun 1.5 Ahead-of-Time Native Compilation</h3>
+        <p><a href="https://bun.com/blog/bun-v1.5" target="_blank" rel="noopener">bun.com/blog/bun-v1.5</a> — Adds <code>bun compile</code> to emit native executables; Anthropic reports ~40% lower CPU and memory use on Claude Code.</p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Reduces runtime startup overhead and memory footprint for CLI tools and developer agents shipped in JavaScript/TypeScript.</li>
+          <li><strong>Useful For / Relevant To:</strong> CLI authors, edge/serverless engineers, and AI coding-tool builders.</li>
+          <li><strong>Cost for Users:</strong> Free and open-source (MIT); main trade-off is maintaining compatibility checks across native target platforms and Node APIs.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Production-usable for CLI distribution now; broad adoption will push Node and Deno to match AOT ergonomics in 2027.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>2. Critical Node.js 26.15.1 V8 Security Patch</h3>
+        <p><a href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability" target="_blank" rel="noopener">nodejs.org Security Advisory</a> — Fixes a memory corruption / DoS / RCE vulnerability in V8's <code>JSON.parse</code> affecting Node 26 (Node 24 and 22 unaffected).</p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Closes remote crash and potential code-execution exposure on untrusted JSON payloads.</li>
+          <li><strong>Useful For / Relevant To:</strong> Any backend team running Node.js 26 in production APIs or workers.</li>
+          <li><strong>Cost for Users:</strong> Free patch upgrade; minor QA/redeploy maintenance window required.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Immediate action recommended before year-end traffic spikes; reinforces keeping LTS lines (22/24) separated from Current releases.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>3. TypeScript 7.1 Content Mapper API &amp; Next.js 17 Turbopack Move</h3>
+        <p><a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank" rel="noopener">Content Mappers</a> · <a href="https://oxc.rs/blog/2026-12-18-tsrs-7-1" target="_blank" rel="noopener">tsrs 7.1</a> · <a href="https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack" target="_blank" rel="noopener">Next.js Turbopack</a></p>
+        <ul class="fields">
+          <li><strong>Problem Solved:</strong> Eliminates brittle custom plugins for typing non-TS files (Markdown, CSS, SQL) while simplifying bundler maintenance by retiring Webpack in Next.js 17.</li>
+          <li><strong>Useful For / Relevant To:</strong> Full-stack web developers, design-system maintainers, and monorepo teams.</li>
+          <li><strong>Cost for Users:</strong> Free and open-source; migration cost hits teams relying on legacy Webpack loaders.</li>
+          <li><strong>How Far &amp; Where It Leads:</strong> Marks the decisive consolidation around Rust-backed compilers and unified type-checking across web stacks in 2027.</li>
+        </ul>
+      </div>
+
+      <div class="arc">
+        <strong>Where This Fits — The Arc:</strong> Web tooling is quietly maturing from "fast bundlers" into <em>predictable native pipelines</em> — smaller binaries, stronger JSON safety boundaries, and first-class types for non-code assets.
+      </div>
+    </section>
+
+    <!-- 7. AGRICULTURE, FERTILIZER, GRAIN STOCKS & MUSHROOMS -->
+    <section id="agriculture">
+      <h2>7. Agriculture, Fertilizer, Grain Stocks &amp; Mushroom Rates</h2>
+      <div class="card">
+        <h3>Fertilizer Supply &amp; FY2026–27 Subsidy Watch</h3>
+        <div class="meta">Sources: <a href="https://www.jagran.com/business/biz-india-ensures-adequate-fertilizer-for-rabi-season-202627-40479789.html" target="_blank" rel="noopener">Dainik Jagran (24 Dec)</a> · <a href="https://hindi.business-standard.com/economy/news-economy/india-fertilizer-crisis-subsidy-import-dependency-2026-id-17950538322/" target="_blank" rel="noopener">Business Standard (27 Dec)</a> · <a href="https://www.bighaat.com/kisan-vedika/blogs/rabi-fertilizer-subsidy-2026-nbs-dap-npk-potash-prices" target="_blank" rel="noopener">BigHaat NBS Analysis</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348906" target="_blank" rel="noopener">PIB (12 Dec)</a></div>
+        <ul class="fields">
+          <li><strong>Rabi 2026–27 NBS Outlay:</strong> <strong>₹62,370.02 crore</strong>. Per-kg nutrient rates: N ₹94.21, P ₹66.11, K ₹2.38, S ₹10.42 (1 Oct 2026 – 31 Mar 2027).</li>
+          <li><strong>Retail Benchmarks:</strong> DAP capped at <strong>₹1,350 / 50 kg bag</strong> (extra support above NBS); Urea fixed at <strong>₹242 / 45 kg bag</strong> (₹266.50 incl. neem coating/taxes). NPK grades receive ~₹500–₹750/bag more subsidy than last Rabi, while MOP gets ~₹71/bag.</li>
+          <li><strong>FY27 Subsidy Burden:</strong> India spent ~<strong>₹1.79 lakh crore</strong> through 22 Dec 2026 (~5% above budget estimate); industry body FAI projects total FY27 subsidy could reach <strong>₹2.5 lakh crore</strong> (~47% above BE) after Strait of Hormuz disruptions earlier in 2026 pushed urea production down 24.6% before China's May export return eased global prices (~$392/t in Sep).</li>
+          <li><strong>Supply Assurance:</strong> MoS Anupriya Patel told Parliament that urea, DAP, and MOP availability remained adequate nationwide (1 Oct – 15 Dec 2026) under live <strong>iFMS</strong> tracking.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>FCI Central Pool Grain Stocks (1 December 2026)</h3>
+        <div class="meta">Source: <a href="https://farmioc.com/blog/central-pool-stocks-are-7743-million-tonnes-on-1-december-and-the-number-needs-three-corrections-bef" target="_blank" rel="noopener">Farmioc Central Pool Analysis</a></div>
+        <ul class="fields">
+          <li><strong>Total Foodgrain Stock:</strong> <strong>77.43 MMT</strong> (+28.3% YoY vs. 60.33 MMT).</li>
+          <li><strong>Wheat:</strong> <strong>42.40 MMT</strong> (+42.8% YoY; 2.07× buffer norm of 20.52 MMT).</li>
+          <li><strong>Milled Rice:</strong> <strong>35.10 MMT</strong> (+12.5% YoY; 3.42× buffer norm of 10.25 MMT).</li>
+          <li><strong>Unmilled Paddy:</strong> <strong>46.70 MMT</strong> (+71.7% MoM — keep separate from milled rice to avoid double counting).</li>
+        </ul>
+      </div>
+
+      <h3>White Button Mushroom Market Rates (Updated 30 Dec 2026)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Market / Mandi</th>
+              <th>Date</th>
+              <th>Modal / Avg</th>
+              <th>Min–Max Range</th>
+              <th>Day-over-Day</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://krashimitra.in/bhav/mushroom/haryana/kurukshetra" target="_blank" rel="noopener">Kurukshetra Avg (2 mandis)</a></td>
+              <td>30 Dec</td>
+              <td>₹12,000/q (₹120/kg)</td>
+              <td>₹80–₹140/kg</td>
+              <td>0% (vs ₹12,000/q)</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.commodityonline.com/mandiprices/mushroom/haryana" target="_blank" rel="noopener">Ladwa APMC (Kurukshetra)</a></td>
+              <td>30 Dec</td>
+              <td>₹14,000/q (₹140/kg)</td>
+              <td>₹130–₹140/kg</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.commodityonline.com/mandiprices/mushroom/haryana" target="_blank" rel="noopener">Thanesar APMC (Kurukshetra)</a></td>
+              <td>30 Dec</td>
+              <td>₹10,000/q (₹100/kg)</td>
+              <td>₹80–₹120/kg</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.commodityonline.com/mandiprices/mushroom/nct-of-delhi/azadpur" target="_blank" rel="noopener">APMC Azadpur, Delhi</a></td>
+              <td>30 Dec</td>
+              <td>₹6,750/q (₹67.5/kg)</td>
+              <td>₹50–₹110/kg</td>
+              <td>0% (vs ₹6,750/q)</td>
+            </tr>
+            <tr>
+              <td><a href="https://shroomydelightsagrotech.com/mushroom-price-in-india.html" target="_blank" rel="noopener">Sonipat Farm-Gate (Haryana)</a></td>
+              <td>30 Dec</td>
+              <td>₹134/kg</td>
+              <td>—</td>
+              <td>−3.6% (vs ₹139/kg)</td>
+            </tr>
+            <tr>
+              <td>Delhi NCR Quick-Commerce / Retail</td>
+              <td>Dec '26</td>
+              <td>₹180–₹250/kg</td>
+              <td>~1.8× grower</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="understand">
+        <strong>Understand This — What It Means:</strong> Notice the wide spread between <strong>Azadpur wholesale (₹67.5/kg)</strong> and <strong>Ladwa / Sonipat (₹134–₹140/kg)</strong>. Azadpur blends lower-grade bulk lots, while local Haryana mandis and farm-gate buyers pay a winter premium for fresh Grade-A white button mushrooms — and consumers still pay ~1.8× farm-gate on delivery apps. Meanwhile, flush FCI wheat/rice stocks cushion staple food supply even as fertilizer subsidy costs climb.
+      </div>
+    </section>
+
+    <!-- 8. ABOUT, VISION & GLOSSARY -->
+    <section id="about">
+      <h2>8. About This Dispatch, Vision &amp; Glossary</h2>
+      <div class="card">
+        <p><strong>Why This Dispatch Exists:</strong> VA Graphics Daily Dispatch replaces scattered browser tabs, algorithmic urgency, and fragmented newsletters with one calm, verified daily lens — built to give readers signal without clutter, paired with plain-English "Understand This" explainers whenever numbers or jargon get dense.</p>
+        <p><strong>Author &amp; Production Stack:</strong> Curated and architected by <strong>Vipul Anand</strong> — full-stack web developer, farmer, and software architect in Kurukshetra, Haryana, India — guided by simplicity, flow state, clear mental models, <em>less is more</em> functionality-first design, and attention to tiny details, grounded in a naturalist perspective. Compiled and verified daily with <strong>Gemini (by Google)</strong> on a strictly public-safe publishing workflow.</p>
+        <div class="glossary">
+          <div class="gloss-item"><strong>Real Policy Rate:</strong> Policy Repo rate minus headline CPI inflation. Negative values mean deposit interest lags rising living costs.</div>
+          <div class="gloss-item"><strong>CFPI:</strong> Consumer Food Price Index — tracks retail price changes specifically for India's household food basket.</div>
+          <div class="gloss-item"><strong>NBS:</strong> Nutrient-Based Subsidy — India's per-kg government subsidy formula for phosphorus, potassium, nitrogen, and sulphur in non-urea fertilizers.</div>
+          <div class="gloss-item"><strong>iFMS:</strong> Integrated Fertilizer Management System — live online portal tracking subsidized fertilizer movement from plant/port to PoS retail sale.</div>
+          <div class="gloss-item"><strong>Indian NAQI vs. US EPA AQI:</strong> Two distinct scoring scales converting pollutant concentrations (PM2.5/PM10) into category labels; the US scale is stricter on fine particulates.</div>
+          <div class="gloss-item"><strong>AOT Compilation:</strong> Ahead-of-Time compilation — converting code directly into a native machine executable before launch (e.g., <code>bun compile</code>) for faster startup and lower RAM usage.</div>
+        </div>
+      </div>
+
+      <div class="subscribe">
+        <strong>Subscribe to VA Graphics Daily Dispatch</strong><br>
+        Read past and upcoming public editions at <a href="https://vag.vipulanand.in/" target="_blank" rel="noopener">vag.vipulanand.in</a> or write to <a href="mailto:va@vipulanand.in">va@vipulanand.in</a> with corrections, data notes, or topic suggestions.
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      VA Graphics Daily Dispatch · Public Edition · 31 December 2026 · Kurukshetra, Haryana, India
+    </footer>
+  </div>
+</body>
+</html>
