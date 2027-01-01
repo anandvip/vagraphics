@@ -15,6 +15,36 @@
     "kind": "daily"
   },
   {
+    "id": "2026-12-31",
+    "date": "2026-12-31",
+    "dateLabel": "31 Dec 2026",
+    "month": "2026-12",
+    "monthLabel": "Dec 2026",
+    "title": "Minimalist editorial illustration of a circuit chip and flowing lines among white button mushrooms, beside terraced fields under a setting sun",
+    "caption": "Today’s Editorial Artwork: A circuit chip and flowing lines among white button mushrooms, leading into terraced fields at sunset on the last day of the year. Saved as 2026-12-31-hero.png for the Daily Dispatch gallery carousel.",
+    "image": "/gallery/images/2026-12-31.png",
+    "dispatchUrl": "/dispatch/2026-12/2026-12-31.html",
+    "width": 1344,
+    "height": 756,
+    "sizeKb": 1763,
+    "kind": "daily"
+  },
+  {
+    "id": "2026-12-30",
+    "date": "2026-12-30",
+    "dateLabel": "30 Dec 2026",
+    "month": "2026-12",
+    "monthLabel": "Dec 2026",
+    "title": "Minimalist editorial illustration of a pale morning sun over misty fields, white button mushrooms, and a translucent geometric shield",
+    "caption": "Today’s Editorial Artwork: Morning light over misty fields, clusters of white button mushrooms, and a translucent geometric shield. Saved as 2026-12-30-hero.png for the Daily Dispatch gallery carousel.",
+    "image": "/gallery/images/2026-12-30.png",
+    "dispatchUrl": "/dispatch/2026-12/2026-12-30.html",
+    "width": 1344,
+    "height": 756,
+    "sizeKb": 1477,
+    "kind": "daily"
+  },
+  {
     "id": "2026-12-29",
     "date": "2026-12-29",
     "dateLabel": "29 Dec 2026",
